@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Panel de Liquidez</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Panel de Liquidez — Actualiza 1 vez al día</h1>
+    <div id="last-updated">Última actualización: —</div>
+    <button id="force-refresh">Forzar actualización</button>
+  </header>
+
+  <main id="grid">
+    <!-- Tarjetas de indicador se insertan aquí -->
+  </main>
+
+  <footer>
+    <small>Panel demo. Inserta tu clave FRED en <code>config.js</code> para datos reales.</small>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
